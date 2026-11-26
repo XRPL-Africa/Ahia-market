@@ -1,0 +1,2995 @@
+{
+ "endpoints": {
+  "GET /universities": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "universities": [
+      {
+       "id": 5,
+       "name": "University of British Columbia",
+       "short_name": "UBC",
+       "city": "Vancouver",
+       "currency": "CAD",
+       "country_code": "CA",
+       "country_name": "Canada"
+      },
+      {
+       "id": 4,
+       "name": "University of Toronto",
+       "short_name": "UofT",
+       "city": "Toronto",
+       "currency": "CAD",
+       "country_code": "CA",
+       "country_name": "Canada"
+      },
+      {
+       "id": 1,
+       "name": "University of Benin",
+       "short_name": "UNIBEN",
+       "city": "Benin City",
+       "currency": "NGN",
+       "country_code": "NG",
+       "country_name": "Nigeria"
+      },
+      {
+       "id": 3,
+       "name": "University of Ibadan",
+       "short_name": "UI",
+       "city": "Ibadan",
+       "currency": "NGN",
+       "country_code": "NG",
+       "country_name": "Nigeria"
+      },
+      {
+       "id": 2,
+       "name": "University of Lagos",
+       "short_name": "UNILAG",
+       "city": "Lagos",
+       "currency": "NGN",
+       "country_code": "NG",
+       "country_name": "Nigeria"
+      }
+     ]
+    }
+   }
+  },
+  "GET /categories": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "categories": [
+      {
+       "id": 1,
+       "parent_id": null,
+       "name": "Electronics",
+       "slug": "electronics",
+       "icon": null,
+       "position": 0,
+       "children": [
+        {
+         "id": 2,
+         "parent_id": 1,
+         "name": "Phones & Tablets",
+         "slug": "phones-and-tablets",
+         "icon": null,
+         "position": 1,
+         "children": []
+        },
+        {
+         "id": 3,
+         "parent_id": 1,
+         "name": "Laptops & Accessories",
+         "slug": "laptops-and-accessories",
+         "icon": null,
+         "position": 2,
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": 4,
+       "parent_id": null,
+       "name": "Books & Study",
+       "slug": "books-and-study",
+       "icon": null,
+       "position": 3,
+       "children": [
+        {
+         "id": 5,
+         "parent_id": 4,
+         "name": "Textbooks",
+         "slug": "textbooks",
+         "icon": null,
+         "position": 4,
+         "children": []
+        },
+        {
+         "id": 6,
+         "parent_id": 4,
+         "name": "Stationery",
+         "slug": "stationery",
+         "icon": null,
+         "position": 5,
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": 7,
+       "parent_id": null,
+       "name": "Fashion",
+       "slug": "fashion",
+       "icon": null,
+       "position": 6,
+       "children": [
+        {
+         "id": 8,
+         "parent_id": 7,
+         "name": "Clothing",
+         "slug": "clothing",
+         "icon": null,
+         "position": 7,
+         "children": []
+        },
+        {
+         "id": 9,
+         "parent_id": 7,
+         "name": "Shoes & Bags",
+         "slug": "shoes-and-bags",
+         "icon": null,
+         "position": 8,
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": 10,
+       "parent_id": null,
+       "name": "Home & Hostel",
+       "slug": "home-and-hostel",
+       "icon": null,
+       "position": 9,
+       "children": [
+        {
+         "id": 11,
+         "parent_id": 10,
+         "name": "Furniture",
+         "slug": "furniture",
+         "icon": null,
+         "position": 10,
+         "children": []
+        },
+        {
+         "id": 12,
+         "parent_id": 10,
+         "name": "Kitchen & Appliances",
+         "slug": "kitchen-and-appliances",
+         "icon": null,
+         "position": 11,
+         "children": []
+        }
+       ]
+      },
+      {
+       "id": 13,
+       "parent_id": null,
+       "name": "Food & Groceries",
+       "slug": "food-and-groceries",
+       "icon": null,
+       "position": 12,
+       "children": []
+      },
+      {
+       "id": 14,
+       "parent_id": null,
+       "name": "Beauty & Personal Care",
+       "slug": "beauty-and-personal-care",
+       "icon": null,
+       "position": 13,
+       "children": []
+      },
+      {
+       "id": 15,
+       "parent_id": null,
+       "name": "Services",
+       "slug": "services",
+       "icon": null,
+       "position": 14,
+       "children": []
+      },
+      {
+       "id": 16,
+       "parent_id": null,
+       "name": "Other",
+       "slug": "other",
+       "icon": null,
+       "position": 15,
+       "children": []
+      }
+     ]
+    }
+   }
+  },
+  "POST /auth/register": {
+   "status": 201,
+   "request": {
+    "email": "seller@t.com",
+    "password": "Passw0rdX",
+    "firstName": "Seller",
+    "lastName": "Test",
+    "universityId": 1
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "user": {
+      "id": 2,
+      "email": "seller@t.com",
+      "phone": null,
+      "role": "user",
+      "kyc_status": "none",
+      "email_verified_at": null,
+      "created_at": "2026-10-23T01:35:17.000Z",
+      "first_name": "Seller",
+      "last_name": "Test",
+      "display_name": "Seller Test",
+      "avatar_url": null,
+      "bio": null,
+      "campus_location": null,
+      "university_id": 1,
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "currency": "NGN",
+      "country_code": "NG",
+      "country_name": "Nigeria"
+     },
+     "accessToken": "eyJhbGciOiJIUzI1NiIs..."
+    }
+   }
+  },
+  "POST /auth/login": {
+   "status": 200,
+   "request": {
+    "email": "admin@t.com",
+    "password": "Passw0rdX"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "user": {
+      "id": 1,
+      "email": "admin@t.com",
+      "phone": null,
+      "role": "admin",
+      "kyc_status": "approved",
+      "email_verified_at": "2026-10-23T01:35:13.000Z",
+      "created_at": "2026-10-23T01:35:13.000Z",
+      "first_name": "Ahia",
+      "last_name": "Admin",
+      "display_name": "Ahia Admin",
+      "avatar_url": null,
+      "bio": null,
+      "campus_location": null,
+      "university_id": 1,
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "currency": "NGN",
+      "country_code": "NG",
+      "country_name": "Nigeria"
+     },
+     "accessToken": "eyJhbGciOiJIUzI1NiIs..."
+    }
+   }
+  },
+  "GET /users/me": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "user": {
+      "id": 6,
+      "email": "outsider@t.com",
+      "phone": null,
+      "role": "user",
+      "kyc_status": "none",
+      "email_verified_at": "2026-10-23T01:35:18.000Z",
+      "created_at": "2026-10-23T01:35:18.000Z",
+      "first_name": "Outsider",
+      "last_name": "Test",
+      "display_name": "Outsider Test",
+      "avatar_url": null,
+      "bio": null,
+      "campus_location": null,
+      "university_id": 4,
+      "university_name": "University of Toronto",
+      "university_short_name": "UofT",
+      "currency": "CAD",
+      "country_code": "CA",
+      "country_name": "Canada"
+     }
+    }
+   }
+  },
+  "PATCH /users/me": {
+   "status": 200,
+   "request": {
+    "bio": "I sell things",
+    "campusLocation": "Hostel B",
+    "phone": "+234 801 111 2222"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "user": {
+      "id": 2,
+      "email": "seller@t.com",
+      "phone": "+2348011112222",
+      "role": "user",
+      "kyc_status": "none",
+      "email_verified_at": "2026-10-23T01:35:17.000Z",
+      "created_at": "2026-10-23T01:35:17.000Z",
+      "first_name": "Seller",
+      "last_name": "Test",
+      "display_name": "Seller Test",
+      "avatar_url": null,
+      "bio": "I sell things",
+      "campus_location": "Hostel B",
+      "university_id": 1,
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "currency": "NGN",
+      "country_code": "NG",
+      "country_name": "Nigeria"
+     }
+    }
+   }
+  },
+  "POST /users/me/avatar": {
+   "status": 200,
+   "request": "[multipart]",
+   "response": {
+    "success": true,
+    "data": {
+     "user": {
+      "id": 2,
+      "email": "seller@t.com",
+      "phone": "+2348011112222",
+      "role": "user",
+      "kyc_status": "none",
+      "email_verified_at": "2026-10-23T01:35:17.000Z",
+      "created_at": "2026-10-23T01:35:17.000Z",
+      "first_name": "Seller",
+      "last_name": "Test",
+      "display_name": "Seller Test",
+      "avatar_url": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "bio": "I sell things",
+      "campus_location": "Hostel B",
+      "university_id": 1,
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "currency": "NGN",
+      "country_code": "NG",
+      "country_name": "Nigeria"
+     }
+    }
+   }
+  },
+  "POST /kyc": {
+   "status": 201,
+   "request": "[multipart]",
+   "response": {
+    "success": true,
+    "data": {
+     "status": "pending"
+    }
+   }
+  },
+  "GET /admin/kyc": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "submissions": [
+      {
+       "id": 1,
+       "user_id": 2,
+       "id_type": "national_id",
+       "status": "pending",
+       "submitted_at": "2026-10-23T01:35:18.000Z",
+       "reviewed_at": null,
+       "display_name": "Seller Test",
+       "email": "seller@t.com"
+      },
+      {
+       "id": 2,
+       "user_id": 3,
+       "id_type": "national_id",
+       "status": "pending",
+       "submitted_at": "2026-10-23T01:35:18.000Z",
+       "reviewed_at": null,
+       "display_name": "Seller2 Test",
+       "email": "seller2@t.com"
+      }
+     ]
+    }
+   }
+  },
+  "GET /admin/kyc/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "submission": {
+      "id": 1,
+      "userId": 2,
+      "email": "seller@t.com",
+      "displayName": "Seller Test",
+      "idType": "national_id",
+      "idNumber": "NIN-12345678901",
+      "status": "pending",
+      "rejectionReason": null,
+      "hasSelfie": false,
+      "submittedAt": "2026-10-23T01:35:18.000Z",
+      "reviewedAt": null
+     }
+    }
+   }
+  },
+  "POST /admin/kyc/:id/approve": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /admin/kyc/:id/reject": {
+   "status": 200,
+   "request": {
+    "reason": "Blurry photo"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "GET /kyc/status": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "kycStatus": "rejected",
+     "latestSubmission": {
+      "id": 2,
+      "id_type": "national_id",
+      "status": "rejected",
+      "rejection_reason": "Blurry photo",
+      "submitted_at": "2026-10-23T01:35:18.000Z",
+      "reviewed_at": "2026-10-23T01:35:19.000Z"
+     }
+    }
+   }
+  },
+  "POST /products": {
+   "status": 201,
+   "request": {
+    "title": "iPhone 12 128GB",
+    "description": "Clean",
+    "price": 2500.5,
+    "categoryId": 2,
+    "condition": "used",
+    "stock": 5
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "product": {
+      "id": 1,
+      "seller_id": 2,
+      "university_id": 1,
+      "category_id": 2,
+      "title": "iPhone 12 128GB",
+      "description": "Clean",
+      "price_minor": 250050,
+      "currency": "NGN",
+      "condition_type": "used",
+      "stock": 5,
+      "status": "draft",
+      "view_count": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "updated_at": "2026-10-23T01:35:19.000Z",
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "seller_kyc_status": "approved",
+      "category_name": "Phones & Tablets",
+      "seller_rating": null,
+      "seller_review_count": 0,
+      "images": []
+     }
+    }
+   }
+  },
+  "POST /products/:id/images": {
+   "status": 201,
+   "request": "[multipart]",
+   "response": {
+    "success": true,
+    "data": {
+     "product": {
+      "id": 1,
+      "seller_id": 2,
+      "university_id": 1,
+      "category_id": 2,
+      "title": "iPhone 12 128GB",
+      "description": "Clean",
+      "price_minor": 250050,
+      "currency": "NGN",
+      "condition_type": "used",
+      "stock": 5,
+      "status": "draft",
+      "view_count": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "updated_at": "2026-10-23T01:35:19.000Z",
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "seller_kyc_status": "approved",
+      "category_name": "Phones & Tablets",
+      "seller_rating": null,
+      "seller_review_count": 0,
+      "images": [
+       {
+        "id": 1,
+        "url": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+        "position": 0
+       },
+       {
+        "id": 2,
+        "url": "http://localhost:4000/uploads/products/f043b4c6-9d64-41a2-ab2d-6aed813cf887.png",
+        "position": 1
+       }
+      ]
+     }
+    }
+   }
+  },
+  "PATCH /products/:id": {
+   "status": 200,
+   "request": {
+    "status": "active"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "product": {
+      "id": 1,
+      "seller_id": 2,
+      "university_id": 1,
+      "category_id": 2,
+      "title": "iPhone 12 128GB",
+      "description": "Clean",
+      "price_minor": 250050,
+      "currency": "NGN",
+      "condition_type": "used",
+      "stock": 5,
+      "status": "active",
+      "view_count": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "updated_at": "2026-10-23T01:35:19.000Z",
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "seller_kyc_status": "approved",
+      "category_name": "Phones & Tablets",
+      "seller_rating": null,
+      "seller_review_count": 0,
+      "images": [
+       {
+        "id": 1,
+        "url": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+        "position": 0
+       },
+       {
+        "id": 2,
+        "url": "http://localhost:4000/uploads/products/f043b4c6-9d64-41a2-ab2d-6aed813cf887.png",
+        "position": 1
+       }
+      ]
+     }
+    }
+   }
+  },
+  "GET /products": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "products": [
+      {
+       "id": 3,
+       "title": "Last Unit Lamp",
+       "price_minor": 50000,
+       "currency": "NGN",
+       "condition_type": "used",
+       "stock": 1,
+       "status": "active",
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "university_id": 1,
+       "university_short_name": "UNIBEN",
+       "university_name": "University of Benin",
+       "seller_id": 2,
+       "seller_name": "Seller Test",
+       "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+       "category_id": 10,
+       "category_name": "Home & Hostel",
+       "image_url": "http://localhost:4000/uploads/products/79b1d9c4-cdf9-4d0d-9b03-21cd89869483.png"
+      },
+      {
+       "id": 2,
+       "title": "Calculus Textbook",
+       "price_minor": 100000,
+       "currency": "NGN",
+       "condition_type": "used",
+       "stock": 5,
+       "status": "active",
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "university_id": 1,
+       "university_short_name": "UNIBEN",
+       "university_name": "University of Benin",
+       "seller_id": 3,
+       "seller_name": "Seller2 Test",
+       "seller_avatar": null,
+       "category_id": 5,
+       "category_name": "Textbooks",
+       "image_url": "http://localhost:4000/uploads/products/9519ab04-2aa6-4bd1-ab92-0a38fe5064d6.png"
+      },
+      {
+       "id": 1,
+       "title": "iPhone 12 128GB",
+       "price_minor": 250050,
+       "currency": "NGN",
+       "condition_type": "used",
+       "stock": 5,
+       "status": "active",
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "university_id": 1,
+       "university_short_name": "UNIBEN",
+       "university_name": "University of Benin",
+       "seller_id": 2,
+       "seller_name": "Seller Test",
+       "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+       "category_id": 2,
+       "category_name": "Phones & Tablets",
+       "image_url": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png"
+      }
+     ],
+     "page": {
+      "page": 1,
+      "limit": 50,
+      "total": 3,
+      "pages": 1
+     },
+     "scope": "all_universities"
+    }
+   }
+  },
+  "GET /products/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "product": {
+      "id": 1,
+      "seller_id": 2,
+      "university_id": 1,
+      "category_id": 2,
+      "title": "iPhone 12 128GB",
+      "description": "Clean",
+      "price_minor": 250050,
+      "currency": "NGN",
+      "condition_type": "used",
+      "stock": 5,
+      "status": "active",
+      "view_count": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "updated_at": "2026-10-23T01:35:19.000Z",
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "seller_kyc_status": "approved",
+      "category_name": "Phones & Tablets",
+      "seller_rating": null,
+      "seller_review_count": 0,
+      "images": [
+       {
+        "id": 1,
+        "url": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+        "position": 0
+       },
+       {
+        "id": 2,
+        "url": "http://localhost:4000/uploads/products/f043b4c6-9d64-41a2-ab2d-6aed813cf887.png",
+        "position": 1
+       }
+      ]
+     }
+    }
+   }
+  },
+  "GET /products/mine": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "products": [
+      {
+       "id": 4,
+       "title": "iPhone 12 128GB",
+       "price_minor": 250050,
+       "currency": "NGN",
+       "condition_type": "used",
+       "stock": 5,
+       "status": "draft",
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "university_id": 1,
+       "university_short_name": "UNIBEN",
+       "university_name": "University of Benin",
+       "seller_id": 2,
+       "seller_name": "Seller Test",
+       "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+       "category_id": 2,
+       "category_name": "Phones & Tablets",
+       "image_url": null
+      },
+      {
+       "id": 3,
+       "title": "Last Unit Lamp",
+       "price_minor": 50000,
+       "currency": "NGN",
+       "condition_type": "used",
+       "stock": 1,
+       "status": "active",
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "university_id": 1,
+       "university_short_name": "UNIBEN",
+       "university_name": "University of Benin",
+       "seller_id": 2,
+       "seller_name": "Seller Test",
+       "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+       "category_id": 10,
+       "category_name": "Home & Hostel",
+       "image_url": "http://localhost:4000/uploads/products/79b1d9c4-cdf9-4d0d-9b03-21cd89869483.png"
+      },
+      {
+       "id": 1,
+       "title": "iPhone 12 128GB",
+       "price_minor": 250050,
+       "currency": "NGN",
+       "condition_type": "used",
+       "stock": 5,
+       "status": "active",
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "university_id": 1,
+       "university_short_name": "UNIBEN",
+       "university_name": "University of Benin",
+       "seller_id": 2,
+       "seller_name": "Seller Test",
+       "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+       "category_id": 2,
+       "category_name": "Phones & Tablets",
+       "image_url": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png"
+      }
+     ],
+     "page": {
+      "page": 1,
+      "limit": 20,
+      "total": 3,
+      "pages": 1
+     }
+    }
+   }
+  },
+  "POST /cart/items": {
+   "status": 201,
+   "request": {
+    "productId": 1,
+    "quantity": 2
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "cart": {
+      "currency": "NGN",
+      "sellers": [
+       {
+        "sellerId": 2,
+        "sellerName": "Seller Test",
+        "items": [
+         {
+          "productId": 1,
+          "title": "iPhone 12 128GB",
+          "imageUrl": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+          "unitPriceMinor": 250050,
+          "quantity": 2,
+          "lineTotalMinor": 500100,
+          "availableStock": 5,
+          "issue": null
+         }
+        ],
+        "subtotalMinor": 500100
+       }
+      ],
+      "itemCount": 2,
+      "subtotalMinor": 500100,
+      "hasIssues": false
+     }
+    }
+   }
+  },
+  "PATCH /cart/items/:id": {
+   "status": 200,
+   "request": {
+    "quantity": 2
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "cart": {
+      "currency": "NGN",
+      "sellers": [
+       {
+        "sellerId": 2,
+        "sellerName": "Seller Test",
+        "items": [
+         {
+          "productId": 1,
+          "title": "iPhone 12 128GB",
+          "imageUrl": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+          "unitPriceMinor": 250050,
+          "quantity": 2,
+          "lineTotalMinor": 500100,
+          "availableStock": 5,
+          "issue": null
+         }
+        ],
+        "subtotalMinor": 500100
+       },
+       {
+        "sellerId": 3,
+        "sellerName": "Seller2 Test",
+        "items": [
+         {
+          "productId": 2,
+          "title": "Calculus Textbook",
+          "imageUrl": "http://localhost:4000/uploads/products/9519ab04-2aa6-4bd1-ab92-0a38fe5064d6.png",
+          "unitPriceMinor": 100000,
+          "quantity": 1,
+          "lineTotalMinor": 100000,
+          "availableStock": 5,
+          "issue": null
+         }
+        ],
+        "subtotalMinor": 100000
+       }
+      ],
+      "itemCount": 3,
+      "subtotalMinor": 600100,
+      "hasIssues": false
+     }
+    }
+   }
+  },
+  "POST /wishlist/:id": {
+   "status": 201,
+   "response": {
+    "success": true,
+    "data": {
+     "items": [
+      {
+       "id": 3,
+       "title": "Last Unit Lamp",
+       "price_minor": 50000,
+       "currency": "NGN",
+       "status": "active",
+       "stock": 1,
+       "added_at": "2026-10-23T01:35:19.000Z",
+       "image_url": "http://localhost:4000/uploads/products/79b1d9c4-cdf9-4d0d-9b03-21cd89869483.png"
+      }
+     ]
+    }
+   }
+  },
+  "DELETE /cart/items/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "cart": {
+      "currency": "NGN",
+      "sellers": [
+       {
+        "sellerId": 2,
+        "sellerName": "Seller Test",
+        "items": [
+         {
+          "productId": 1,
+          "title": "iPhone 12 128GB",
+          "imageUrl": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+          "unitPriceMinor": 250050,
+          "quantity": 2,
+          "lineTotalMinor": 500100,
+          "availableStock": 5,
+          "issue": null
+         }
+        ],
+        "subtotalMinor": 500100
+       },
+       {
+        "sellerId": 3,
+        "sellerName": "Seller2 Test",
+        "items": [
+         {
+          "productId": 2,
+          "title": "Calculus Textbook",
+          "imageUrl": "http://localhost:4000/uploads/products/9519ab04-2aa6-4bd1-ab92-0a38fe5064d6.png",
+          "unitPriceMinor": 100000,
+          "quantity": 1,
+          "lineTotalMinor": 100000,
+          "availableStock": 5,
+          "issue": null
+         }
+        ],
+        "subtotalMinor": 100000
+       }
+      ],
+      "itemCount": 3,
+      "subtotalMinor": 600100,
+      "hasIssues": false
+     }
+    }
+   }
+  },
+  "POST /orders/checkout#fiat": {
+   "status": 201,
+   "request": {
+    "paymentMethod": "fiat"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "order": {
+      "id": 1,
+      "order_number": "AH-MVKASO2B-CDC2FC",
+      "buyer_id": 4,
+      "university_id": 1,
+      "price_currency": "NGN",
+      "payment_currency": "NGN",
+      "payment_method": "paystack",
+      "subtotal_minor": 650100,
+      "total_paid_minor": 650100,
+      "fx_rate": null,
+      "status": "pending_payment",
+      "paid_at": null,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "sellerOrders": [
+       {
+        "id": 1,
+        "order_id": 1,
+        "seller_id": 2,
+        "buyer_id": 4,
+        "subtotal_minor": 550100,
+        "settle_currency": "NGN",
+        "settle_gross_minor": 550100,
+        "status": "awaiting_payment",
+        "pickup_point_id": null,
+        "shipped_at": null,
+        "delivered_at": null,
+        "buyer_confirmed_at": null,
+        "release_at": null,
+        "completed_at": null,
+        "auto_completed": 0,
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "order_number": "AH-MVKASO2B-CDC2FC",
+        "payment_method": "paystack",
+        "payment_currency": "NGN",
+        "order_status": "pending_payment",
+        "seller_name": "Seller Test",
+        "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+        "buyer_name": "Buyer Test",
+        "buyer_avatar": null,
+        "pickup_point": null,
+        "items": [
+         {
+          "id": 1,
+          "seller_order_id": 1,
+          "product_id": 1,
+          "title": "iPhone 12 128GB",
+          "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+          "unit_price_minor": 250050,
+          "quantity": 2
+         },
+         {
+          "id": 2,
+          "seller_order_id": 1,
+          "product_id": 3,
+          "title": "Last Unit Lamp",
+          "image": "http://localhost:4000/uploads/products/79b1d9c4-cdf9-4d0d-9b03-21cd89869483.png",
+          "unit_price_minor": 50000,
+          "quantity": 1
+         }
+        ]
+       },
+       {
+        "id": 2,
+        "order_id": 1,
+        "seller_id": 3,
+        "buyer_id": 4,
+        "subtotal_minor": 100000,
+        "settle_currency": "NGN",
+        "settle_gross_minor": 100000,
+        "status": "awaiting_payment",
+        "pickup_point_id": null,
+        "shipped_at": null,
+        "delivered_at": null,
+        "buyer_confirmed_at": null,
+        "release_at": null,
+        "completed_at": null,
+        "auto_completed": 0,
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "order_number": "AH-MVKASO2B-CDC2FC",
+        "payment_method": "paystack",
+        "payment_currency": "NGN",
+        "order_status": "pending_payment",
+        "seller_name": "Seller2 Test",
+        "seller_avatar": null,
+        "buyer_name": "Buyer Test",
+        "buyer_avatar": null,
+        "pickup_point": null,
+        "items": [
+         {
+          "id": 3,
+          "seller_order_id": 2,
+          "product_id": 2,
+          "title": "Calculus Textbook",
+          "image": "http://localhost:4000/uploads/products/9519ab04-2aa6-4bd1-ab92-0a38fe5064d6.png",
+          "unit_price_minor": 100000,
+          "quantity": 1
+         }
+        ]
+       }
+      ],
+      "payment": {
+       "provider": "paystack",
+       "status": "pending",
+       "reference": "ahia_AH-MVKASO2B-CDC2FC_d422c1",
+       "expiresAt": "2026-10-23T02:05:19.000Z",
+       "destinationTag": null,
+       "txHash": null
+      }
+     },
+     "payment": {
+      "provider": "paystack",
+      "reference": "ahia_AH-MVKASO2B-CDC2FC_d422c1",
+      "amountMinor": 650100,
+      "currency": "NGN",
+      "authorizationUrl": "https://mock.paystack.local/pay/ahia_AH-MVKASO2B-CDC2FC_d422c1",
+      "expiresAt": "2026-10-23T02:05:19.772Z"
+     }
+    }
+   }
+  },
+  "POST /orders/:id/cancel": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "DELETE /cart": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "cart": {
+      "currency": "NGN",
+      "sellers": [],
+      "itemCount": 0,
+      "subtotalMinor": 0,
+      "hasIssues": false
+     }
+    }
+   }
+  },
+  "POST /orders/checkout#xrp": {
+   "status": 201,
+   "request": {
+    "paymentMethod": "xrp"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "order": {
+      "id": 2,
+      "order_number": "AH-MVKASO3F-3B95E1",
+      "buyer_id": 4,
+      "university_id": 1,
+      "price_currency": "NGN",
+      "payment_currency": "XRP",
+      "payment_method": "xrp",
+      "subtotal_minor": 600100,
+      "total_paid_minor": 6001000,
+      "fx_rate": "1000.00000000",
+      "status": "pending_payment",
+      "paid_at": null,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "sellerOrders": [
+       {
+        "id": 3,
+        "order_id": 2,
+        "seller_id": 2,
+        "buyer_id": 4,
+        "subtotal_minor": 500100,
+        "settle_currency": "XRP",
+        "settle_gross_minor": 5001000,
+        "status": "awaiting_payment",
+        "pickup_point_id": null,
+        "shipped_at": null,
+        "delivered_at": null,
+        "buyer_confirmed_at": null,
+        "release_at": null,
+        "completed_at": null,
+        "auto_completed": 0,
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "order_number": "AH-MVKASO3F-3B95E1",
+        "payment_method": "xrp",
+        "payment_currency": "XRP",
+        "order_status": "pending_payment",
+        "seller_name": "Seller Test",
+        "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+        "buyer_name": "Buyer Test",
+        "buyer_avatar": null,
+        "pickup_point": null,
+        "items": [
+         {
+          "id": 4,
+          "seller_order_id": 3,
+          "product_id": 1,
+          "title": "iPhone 12 128GB",
+          "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+          "unit_price_minor": 250050,
+          "quantity": 2
+         }
+        ]
+       },
+       {
+        "id": 4,
+        "order_id": 2,
+        "seller_id": 3,
+        "buyer_id": 4,
+        "subtotal_minor": 100000,
+        "settle_currency": "XRP",
+        "settle_gross_minor": 1000000,
+        "status": "awaiting_payment",
+        "pickup_point_id": null,
+        "shipped_at": null,
+        "delivered_at": null,
+        "buyer_confirmed_at": null,
+        "release_at": null,
+        "completed_at": null,
+        "auto_completed": 0,
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "order_number": "AH-MVKASO3F-3B95E1",
+        "payment_method": "xrp",
+        "payment_currency": "XRP",
+        "order_status": "pending_payment",
+        "seller_name": "Seller2 Test",
+        "seller_avatar": null,
+        "buyer_name": "Buyer Test",
+        "buyer_avatar": null,
+        "pickup_point": null,
+        "items": [
+         {
+          "id": 5,
+          "seller_order_id": 4,
+          "product_id": 2,
+          "title": "Calculus Textbook",
+          "image": "http://localhost:4000/uploads/products/9519ab04-2aa6-4bd1-ab92-0a38fe5064d6.png",
+          "unit_price_minor": 100000,
+          "quantity": 1
+         }
+        ]
+       }
+      ],
+      "payment": {
+       "provider": "xaman_xrpl",
+       "status": "pending",
+       "reference": "ahia_AH-MVKASO3F-3B95E1_326bd9",
+       "expiresAt": "2026-10-23T01:40:19.000Z",
+       "destinationTag": 2,
+       "txHash": null
+      }
+     },
+     "payment": {
+      "provider": "xaman_xrpl",
+      "reference": "ahia_AH-MVKASO3F-3B95E1_326bd9",
+      "amountDrops": 6001000,
+      "amountXrp": 6.001,
+      "destination": "rMockPlatformAddress11111111111111",
+      "destinationTag": 2,
+      "expiresAt": "2026-10-23T01:40:19.804Z",
+      "xaman": {
+       "payloadUuid": "c26d9bba-c09e-44d5-867b-b207ce72f2b2",
+       "deeplink": "https://xumm.app/sign/c26d9bba-c09e-44d5-867b-b207ce72f2b2",
+       "qrPng": "https://xumm.app/sign/c26d9bba-c09e-44d5-867b-b207ce72f2b2_q.png"
+      }
+     }
+    }
+   }
+  },
+  "GET /orders/:id/payment#pending_payment": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "orderId": 3,
+     "status": "pending_payment"
+    }
+   }
+  },
+  "GET /seller/orders": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "orders": [],
+     "page": {
+      "page": 1,
+      "limit": 20,
+      "total": 0,
+      "pages": 0
+     }
+    }
+   }
+  },
+  "POST /dev/mock-pay/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "paid": true
+    }
+   }
+  },
+  "GET /orders/:id/payment#paid": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "orderId": 3,
+     "status": "paid"
+    }
+   }
+  },
+  "GET /cart": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "cart": {
+      "currency": "NGN",
+      "sellers": [],
+      "itemCount": 0,
+      "subtotalMinor": 0,
+      "hasIssues": false
+     }
+    }
+   }
+  },
+  "GET /seller/summary": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "balances": {
+      "NGN": {
+       "pending": 475095,
+       "available": 0,
+       "withdrawn": 0
+      }
+     },
+     "pendingPayout": {
+      "NGN": 475095
+     },
+     "availableToWithdraw": {
+      "NGN": 0
+     },
+     "pendingSales": {
+      "count": 1,
+      "totalsByCurrency": {
+       "NGN": 475095
+      },
+      "orders": [
+       {
+        "id": 5,
+        "order_id": 3,
+        "seller_id": 2,
+        "buyer_id": 4,
+        "subtotal_minor": 500100,
+        "settle_currency": "NGN",
+        "settle_gross_minor": 500100,
+        "fee_bps": 500,
+        "fee_minor": 25005,
+        "seller_net_minor": 475095,
+        "status": "paid",
+        "pickup_point_id": null,
+        "shipped_at": null,
+        "delivered_at": null,
+        "buyer_confirmed_at": null,
+        "release_at": null,
+        "completed_at": null,
+        "auto_completed": 0,
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "order_number": "AH-MVKASO41-6F34ED",
+        "payment_method": "paystack",
+        "payment_currency": "NGN",
+        "order_status": "paid",
+        "seller_name": "Seller Test",
+        "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+        "buyer_name": "Buyer Test",
+        "buyer_avatar": null,
+        "pickup_point": null,
+        "items": [
+         {
+          "id": 6,
+          "seller_order_id": 5,
+          "product_id": 1,
+          "title": "iPhone 12 128GB",
+          "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+          "unit_price_minor": 250050,
+          "quantity": 2
+         }
+        ]
+       }
+      ]
+     }
+    }
+   }
+  },
+  "POST /seller/orders/:id/ship": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "sellerOrder": {
+      "id": 5,
+      "order_id": 3,
+      "seller_id": 2,
+      "buyer_id": 4,
+      "subtotal_minor": 500100,
+      "settle_currency": "NGN",
+      "settle_gross_minor": 500100,
+      "fee_bps": 500,
+      "fee_minor": 25005,
+      "seller_net_minor": 475095,
+      "status": "shipped",
+      "pickup_point_id": null,
+      "shipped_at": "2026-10-23T01:35:19.000Z",
+      "delivered_at": null,
+      "buyer_confirmed_at": null,
+      "release_at": null,
+      "completed_at": null,
+      "auto_completed": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "order_number": "AH-MVKASO41-6F34ED",
+      "payment_method": "paystack",
+      "payment_currency": "NGN",
+      "order_status": "paid",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "buyer_name": "Buyer Test",
+      "buyer_avatar": null,
+      "pickup_point": null,
+      "items": [
+       {
+        "id": 6,
+        "seller_order_id": 5,
+        "product_id": 1,
+        "title": "iPhone 12 128GB",
+        "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+        "unit_price_minor": 250050,
+        "quantity": 2
+       }
+      ],
+      "refundRequests": []
+     }
+    }
+   }
+  },
+  "POST /seller/orders/:id/deliver": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "sellerOrder": {
+      "id": 5,
+      "order_id": 3,
+      "seller_id": 2,
+      "buyer_id": 4,
+      "subtotal_minor": 500100,
+      "settle_currency": "NGN",
+      "settle_gross_minor": 500100,
+      "fee_bps": 500,
+      "fee_minor": 25005,
+      "seller_net_minor": 475095,
+      "status": "delivered",
+      "pickup_point_id": null,
+      "shipped_at": "2026-10-23T01:35:19.000Z",
+      "delivered_at": "2026-10-23T01:35:19.000Z",
+      "buyer_confirmed_at": null,
+      "release_at": "2026-10-30T01:35:19.000Z",
+      "completed_at": null,
+      "auto_completed": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "order_number": "AH-MVKASO41-6F34ED",
+      "payment_method": "paystack",
+      "payment_currency": "NGN",
+      "order_status": "paid",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "buyer_name": "Buyer Test",
+      "buyer_avatar": null,
+      "pickup_point": null,
+      "items": [
+       {
+        "id": 6,
+        "seller_order_id": 5,
+        "product_id": 1,
+        "title": "iPhone 12 128GB",
+        "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+        "unit_price_minor": 250050,
+        "quantity": 2
+       }
+      ],
+      "refundRequests": []
+     }
+    }
+   }
+  },
+  "POST /orders/seller-orders/:id/confirm": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "sellerOrder": {
+      "id": 5,
+      "order_id": 3,
+      "seller_id": 2,
+      "buyer_id": 4,
+      "subtotal_minor": 500100,
+      "settle_currency": "NGN",
+      "settle_gross_minor": 500100,
+      "status": "delivered",
+      "pickup_point_id": null,
+      "shipped_at": "2026-10-23T01:35:19.000Z",
+      "delivered_at": "2026-10-23T01:35:19.000Z",
+      "buyer_confirmed_at": "2026-10-23T01:35:19.000Z",
+      "release_at": "2026-10-26T01:35:19.000Z",
+      "completed_at": null,
+      "auto_completed": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "order_number": "AH-MVKASO41-6F34ED",
+      "payment_method": "paystack",
+      "payment_currency": "NGN",
+      "order_status": "paid",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "buyer_name": "Buyer Test",
+      "buyer_avatar": null,
+      "pickup_point": null,
+      "items": [
+       {
+        "id": 6,
+        "seller_order_id": 5,
+        "product_id": 1,
+        "title": "iPhone 12 128GB",
+        "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+        "unit_price_minor": 250050,
+        "quantity": 2
+       }
+      ],
+      "refundRequests": []
+     }
+    }
+   }
+  },
+  "POST /orders/seller-orders/:id/refund": {
+   "status": 201,
+   "request": {
+    "reason": "damaged",
+    "details": "screen cracked"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "refund": {
+      "id": 1,
+      "seller_order_id": 5,
+      "requested_by": 4,
+      "reason": "damaged",
+      "details": "screen cracked",
+      "status": "open",
+      "resolved_by": null,
+      "resolution_note": null,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "resolved_at": null
+     }
+    }
+   }
+  },
+  "GET /admin/refunds": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "refunds": [
+      {
+       "id": 1,
+       "seller_order_id": 5,
+       "reason": "damaged",
+       "details": "screen cracked",
+       "status": "open",
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "settle_currency": "NGN",
+       "settle_gross_minor": 500100,
+       "order_id": 3,
+       "buyer_name": "Buyer Test",
+       "seller_name": "Seller Test"
+      }
+     ]
+    }
+   }
+  },
+  "POST /admin/refunds/:id/reject": {
+   "status": 200,
+   "request": {
+    "note": "Item was fine"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /admin/refunds/:id/approve": {
+   "status": 200,
+   "request": {},
+   "response": {
+    "success": true,
+    "data": {
+     "autoRefunded": true
+    }
+   }
+  },
+  "POST /dev/mock-sign/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "txid": "MOCK1AAB35BBC7FDCA46A8FC66483D7FD160594A6931CE865478D8700129688F"
+    }
+   }
+  },
+  "GET /wallets": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "wallets": [
+      {
+       "id": 1,
+       "address": "rMockBuyerAccount1111111111111111",
+       "connected_at": "2026-10-23T01:35:20.000Z",
+       "last_used_at": "2026-10-23T01:35:20.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "POST /wallets/xaman/connect": {
+   "status": 201,
+   "response": {
+    "success": true,
+    "data": {
+     "payloadUuid": "62941e59-eb21-422a-a59e-c96b0b2c2116",
+     "deeplink": "https://xumm.app/sign/62941e59-eb21-422a-a59e-c96b0b2c2116",
+     "qrPng": "https://xumm.app/sign/62941e59-eb21-422a-a59e-c96b0b2c2116_q.png"
+    }
+   }
+  },
+  "GET /wallets/xaman/connect/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "status": "connected",
+     "wallets": [
+      {
+       "id": 2,
+       "address": "rMockBuyerAccount1111111111111111",
+       "connected_at": "2026-10-23T01:35:20.000Z",
+       "last_used_at": "2026-10-23T01:35:20.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "GET /admin/flags": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "flags": [
+      {
+       "id": 1,
+       "user_id": 4,
+       "seller_order_id": 7,
+       "reason": "no_receipt_confirmation",
+       "note": "Did not confirm receipt in time; seller was paid automatically.",
+       "created_at": "2026-10-23T01:35:20.000Z",
+       "resolved_at": null,
+       "display_name": "Buyer Test",
+       "email": "buyer@t.com"
+      }
+     ]
+    }
+   }
+  },
+  "POST /payouts/accounts#xrp": {
+   "status": 201,
+   "request": {
+    "type": "xrp",
+    "address": "rPT1Sjq2YGrBMTttX4GZHjKu9dyfzbpAYe",
+    "destinationTag": 123
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "account": {
+      "id": 1,
+      "type": "xrp",
+      "currency": "XRP",
+      "isDefault": true,
+      "bankName": null,
+      "bankCode": null,
+      "accountName": null,
+      "accountNumberMasked": null,
+      "xrpAddress": "rPT1Sjq2YGrBMTttX4GZHjKu9dyfzbpAYe",
+      "xrpDestTag": 123
+     }
+    }
+   }
+  },
+  "POST /payouts": {
+   "status": 201,
+   "request": {
+    "payoutAccountId": 1
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "payout": {
+      "id": 1,
+      "user_id": 3,
+      "payout_account_id": 1,
+      "currency": "XRP",
+      "amount_minor": 950000,
+      "status": "requested",
+      "provider_ref": null,
+      "xrp_tx_hash": null,
+      "failure_reason": null,
+      "requested_at": "2026-10-23T01:35:20.000Z",
+      "completed_at": null
+     }
+    }
+   }
+  },
+  "GET /admin/payouts": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "payouts": [
+      {
+       "id": 1,
+       "user_id": 3,
+       "currency": "XRP",
+       "amount_minor": 950000,
+       "status": "requested",
+       "requested_at": "2026-10-23T01:35:20.000Z",
+       "display_name": "Seller2 Test",
+       "email": "seller2@t.com",
+       "account_type": "xrp",
+       "bank_name": null,
+       "bank_code": null,
+       "account_name": null,
+       "xrp_address": "rPT1Sjq2YGrBMTttX4GZHjKu9dyfzbpAYe",
+       "xrp_dest_tag": 123,
+       "accountNumber": null
+      }
+     ]
+    }
+   }
+  },
+  "POST /admin/payouts/:id/processing": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /admin/payouts/:id/paid": {
+   "status": 200,
+   "request": {
+    "xrpTxHash": "ABC123"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /payouts/accounts#bank": {
+   "status": 201,
+   "request": {
+    "type": "bank",
+    "bankName": "GTBank",
+    "accountNumber": "0123456789",
+    "accountName": "Seller Test"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "account": {
+      "id": 2,
+      "type": "bank",
+      "currency": "NGN",
+      "isDefault": true,
+      "bankName": "GTBank",
+      "bankCode": null,
+      "accountName": "Seller Test",
+      "accountNumberMasked": "****6789",
+      "xrpAddress": null,
+      "xrpDestTag": null
+     }
+    }
+   }
+  },
+  "POST /admin/payouts/:id/fail": {
+   "status": 200,
+   "request": {
+    "reason": "Account name mismatch"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "GET /admin/payment-issues": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "issues": [
+      {
+       "id": 22,
+       "actor_id": null,
+       "action": "payment.problem",
+       "entity_type": "order",
+       "entity_id": 8,
+       "meta": {
+        "paymentId": 8,
+        "reason": "paid 250049 NGN (requested 250050), expected 250050 NGN"
+       },
+       "created_at": "2026-10-23T01:35:20.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "POST /conversations": {
+   "status": 201,
+   "request": {
+    "productId": 1,
+    "message": "Is it still available?"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "conversation": {
+      "id": 1,
+      "buyer_id": 4,
+      "seller_id": 2,
+      "product_id": 1,
+      "last_message_at": "2026-10-23T01:35:20.000Z",
+      "created_at": "2026-10-23T01:35:20.000Z"
+     }
+    }
+   }
+  },
+  "GET /conversations/unread-count": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "unread": 1
+    }
+   }
+  },
+  "GET /conversations/:id/messages": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "messages": [
+      {
+       "id": 1,
+       "sender_id": 4,
+       "body": "Is it still available?",
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:20.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "POST /conversations/:id/messages": {
+   "status": 201,
+   "request": {
+    "body": "Yes it is"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "message": {
+      "id": 2,
+      "conversation_id": 1,
+      "sender_id": 2,
+      "body": "Yes it is",
+      "read_at": null,
+      "created_at": "2026-10-23T01:35:20.000Z"
+     }
+    }
+   }
+  },
+  "GET /conversations": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "conversations": [
+      {
+       "id": 1,
+       "product_id": 1,
+       "buyer_id": 4,
+       "seller_id": 2,
+       "last_message_at": "2026-10-23T01:35:20.000Z",
+       "product_title": "iPhone 12 128GB",
+       "product_image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+       "other_user_id": 2,
+       "other_name": "Seller Test",
+       "other_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+       "last_message": "Thanks for your order!",
+       "unread": 2
+      }
+     ]
+    }
+   }
+  },
+  "POST /products/:id/reviews": {
+   "status": 201,
+   "request": {
+    "sellerOrderId": 5,
+    "rating": 5,
+    "body": "Great phone"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "id": 1
+    }
+   }
+  },
+  "GET /products/:id/reviews": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "reviews": [
+      {
+       "id": 1,
+       "rating": 5,
+       "body": "Great phone",
+       "created_at": "2026-10-23T01:35:20.000Z",
+       "reviewer_name": "Buyer Test",
+       "reviewer_avatar": null
+      }
+     ],
+     "summary": {
+      "count": 1,
+      "average": 5
+     },
+     "page": {
+      "page": 1,
+      "limit": 20,
+      "total": 1,
+      "pages": 1
+     }
+    }
+   }
+  },
+  "GET /notifications": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "notifications": [
+      {
+       "id": 27,
+       "type": "new_order",
+       "title": "You have a new order",
+       "body": "Prepare the item for delivery.",
+       "data": {
+        "sellerOrderId": 10
+       },
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:20.000Z"
+      },
+      {
+       "id": 25,
+       "type": "new_order",
+       "title": "You have a new order",
+       "body": "Prepare the item for delivery.",
+       "data": {
+        "sellerOrderId": 8
+       },
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:20.000Z"
+      },
+      {
+       "id": 23,
+       "type": "payout_failed",
+       "title": "Payout failed",
+       "body": "Account name mismatch. The funds are back in your available balance.",
+       "data": {
+        "payoutId": 2
+       },
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:20.000Z"
+      },
+      {
+       "id": 12,
+       "type": "payout_available",
+       "title": "Payment released",
+       "body": "Funds from a completed order are now available to withdraw.",
+       "data": {
+        "sellerOrderId": 5
+       },
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:19.000Z"
+      },
+      {
+       "id": 10,
+       "type": "refund_requested",
+       "title": "A buyer requested a refund",
+       "body": "Your payout for this order is on hold until it is resolved.",
+       "data": {
+        "sellerOrderId": 5,
+        "refundId": 1
+       },
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:19.000Z"
+      },
+      {
+       "id": 9,
+       "type": "receipt_confirmed",
+       "title": "Buyer confirmed receipt",
+       "body": "Your payout is released after the 3-day refund window.",
+       "data": {
+        "sellerOrderId": 5
+       },
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:19.000Z"
+      },
+      {
+       "id": 5,
+       "type": "new_order",
+       "title": "You have a new order",
+       "body": "Prepare the item for delivery.",
+       "data": {
+        "sellerOrderId": 5
+       },
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:19.000Z"
+      },
+      {
+       "id": 1,
+       "type": "kyc_approved",
+       "title": "ID verified",
+       "body": "You can now list products for sale.",
+       "data": null,
+       "read_at": null,
+       "created_at": "2026-10-23T01:35:19.000Z"
+      }
+     ],
+     "unread": 8
+    }
+   }
+  },
+  "POST /notifications/read": {
+   "status": 200,
+   "request": {},
+   "response": {
+    "success": true,
+    "data": {
+     "unread": 0
+    }
+   }
+  },
+  "POST /reports": {
+   "status": 201,
+   "request": {
+    "targetType": "product",
+    "targetId": 3,
+    "reason": "Suspicious listing"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "id": 1
+    }
+   }
+  },
+  "GET /admin/reports": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "reports": [
+      {
+       "id": 1,
+       "reporter_id": 4,
+       "target_type": "product",
+       "target_id": 3,
+       "reason": "Suspicious listing",
+       "details": null,
+       "status": "open",
+       "created_at": "2026-10-23T01:35:20.000Z",
+       "reporter_name": "Buyer Test"
+      }
+     ]
+    }
+   }
+  },
+  "POST /admin/universities": {
+   "status": 201,
+   "request": {
+    "countryCode": "ca",
+    "name": "McGill University",
+    "shortName": "McGill",
+    "city": "Montreal"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "id": 6
+    }
+   }
+  },
+  "PATCH /admin/users/:id/status": {
+   "status": 200,
+   "request": {
+    "status": "suspended"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /users/me/change-password": {
+   "status": 200,
+   "request": {
+    "currentPassword": "Passw0rdX",
+    "newPassword": "Another1234"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "message": "Password changed. Please log in again."
+    }
+   }
+  },
+  "GET /health": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "status": "ok",
+     "time": "2026-10-23T01:35:21.748Z"
+    }
+   }
+  },
+  "GET /auth/me": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "user": {
+      "id": 2,
+      "email": "seller@t.com",
+      "phone": "+2348011112222",
+      "role": "user",
+      "kyc_status": "approved",
+      "email_verified_at": "2026-10-23T01:35:17.000Z",
+      "created_at": "2026-10-23T01:35:17.000Z",
+      "first_name": "Seller",
+      "last_name": "Test",
+      "display_name": "Seller Test",
+      "avatar_url": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "bio": "I sell things",
+      "campus_location": "Hostel B",
+      "university_id": 1,
+      "university_name": "University of Benin",
+      "university_short_name": "UNIBEN",
+      "currency": "NGN",
+      "country_code": "NG",
+      "country_name": "Nigeria"
+     }
+    }
+   }
+  },
+  "POST /auth/refresh": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "accessToken": "eyJhbGciOiJIUzI1NiIs..."
+    }
+   }
+  },
+  "POST /auth/logout": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /auth/logout-all": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /auth/resend-verification": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /auth/verify-email": {
+   "status": 200,
+   "request": {
+    "token": "A2BnIgH4OBMu--E8M3uu_l7-fWLBxAtAcfqiEdaqTNg"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /auth/forgot-password": {
+   "status": 200,
+   "request": {
+    "email": "nobody@t.com"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "message": "If that email is registered, a reset link has been sent."
+    }
+   }
+  },
+  "POST /auth/reset-password": {
+   "status": 200,
+   "request": {
+    "token": "qX7jihjVL3dZ6ln6G9GoMzgSk80BrxOkbXl-aBk1lDw",
+    "password": "Reset12345"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "GET /orders": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "orders": [
+      {
+       "id": 8,
+       "order_number": "AH-MVKASOFH-5FC4D8",
+       "status": "expired",
+       "payment_method": "paystack",
+       "payment_currency": "NGN",
+       "price_currency": "NGN",
+       "subtotal_minor": 250050,
+       "total_paid_minor": 250050,
+       "created_at": "2026-10-23T01:35:20.000Z",
+       "paid_at": null,
+       "seller_count": 1
+      },
+      {
+       "id": 7,
+       "order_number": "AH-MVKASOEK-10BDA9",
+       "status": "paid",
+       "payment_method": "paystack",
+       "payment_currency": "NGN",
+       "price_currency": "NGN",
+       "subtotal_minor": 250050,
+       "total_paid_minor": 250050,
+       "created_at": "2026-10-23T01:35:20.000Z",
+       "paid_at": "2026-10-23T01:35:20.000Z",
+       "seller_count": 1
+      },
+      {
+       "id": 6,
+       "order_number": "AH-MVKASODU-CAA087",
+       "status": "expired",
+       "payment_method": "paystack",
+       "payment_currency": "NGN",
+       "price_currency": "NGN",
+       "subtotal_minor": 250050,
+       "total_paid_minor": 250050,
+       "created_at": "2026-10-23T01:35:20.000Z",
+       "paid_at": null,
+       "seller_count": 1
+      },
+      {
+       "id": 5,
+       "order_number": "AH-MVKASOCY-B8CF17",
+       "status": "paid",
+       "payment_method": "paystack",
+       "payment_currency": "NGN",
+       "price_currency": "NGN",
+       "subtotal_minor": 250050,
+       "total_paid_minor": 250050,
+       "created_at": "2026-10-23T01:35:20.000Z",
+       "paid_at": "2026-10-23T01:35:20.000Z",
+       "seller_count": 1
+      },
+      {
+       "id": 4,
+       "order_number": "AH-MVKASO9H-825D9E",
+       "status": "paid",
+       "payment_method": "xrp",
+       "payment_currency": "XRP",
+       "price_currency": "NGN",
+       "subtotal_minor": 100000,
+       "total_paid_minor": 1000000,
+       "created_at": "2026-10-23T01:35:20.000Z",
+       "paid_at": "2026-10-23T01:35:20.000Z",
+       "seller_count": 1
+      },
+      {
+       "id": 3,
+       "order_number": "AH-MVKASO41-6F34ED",
+       "status": "paid",
+       "payment_method": "paystack",
+       "payment_currency": "NGN",
+       "price_currency": "NGN",
+       "subtotal_minor": 600100,
+       "total_paid_minor": 600100,
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "paid_at": "2026-10-23T01:35:19.000Z",
+       "seller_count": 2
+      },
+      {
+       "id": 2,
+       "order_number": "AH-MVKASO3F-3B95E1",
+       "status": "cancelled",
+       "payment_method": "xrp",
+       "payment_currency": "XRP",
+       "price_currency": "NGN",
+       "subtotal_minor": 600100,
+       "total_paid_minor": 6001000,
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "paid_at": null,
+       "seller_count": 2
+      },
+      {
+       "id": 1,
+       "order_number": "AH-MVKASO2B-CDC2FC",
+       "status": "cancelled",
+       "payment_method": "paystack",
+       "payment_currency": "NGN",
+       "price_currency": "NGN",
+       "subtotal_minor": 650100,
+       "total_paid_minor": 650100,
+       "created_at": "2026-10-23T01:35:19.000Z",
+       "paid_at": null,
+       "seller_count": 2
+      }
+     ],
+     "page": {
+      "page": 1,
+      "limit": 20,
+      "total": 8,
+      "pages": 1
+     }
+    }
+   }
+  },
+  "GET /orders/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "order": {
+      "id": 3,
+      "order_number": "AH-MVKASO41-6F34ED",
+      "buyer_id": 4,
+      "university_id": 1,
+      "price_currency": "NGN",
+      "payment_currency": "NGN",
+      "payment_method": "paystack",
+      "subtotal_minor": 600100,
+      "total_paid_minor": 600100,
+      "fx_rate": null,
+      "status": "paid",
+      "paid_at": "2026-10-23T01:35:19.000Z",
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "sellerOrders": [
+       {
+        "id": 5,
+        "order_id": 3,
+        "seller_id": 2,
+        "buyer_id": 4,
+        "subtotal_minor": 500100,
+        "settle_currency": "NGN",
+        "settle_gross_minor": 500100,
+        "status": "completed",
+        "pickup_point_id": null,
+        "shipped_at": "2026-10-23T01:35:19.000Z",
+        "delivered_at": "2026-10-23T01:35:19.000Z",
+        "buyer_confirmed_at": "2026-10-23T01:35:19.000Z",
+        "release_at": "2026-10-23T01:35:19.000Z",
+        "completed_at": "2026-10-23T01:35:19.000Z",
+        "auto_completed": 0,
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "order_number": "AH-MVKASO41-6F34ED",
+        "payment_method": "paystack",
+        "payment_currency": "NGN",
+        "order_status": "paid",
+        "seller_name": "Seller Test",
+        "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+        "buyer_name": "Buyer Test",
+        "buyer_avatar": null,
+        "pickup_point": null,
+        "items": [
+         {
+          "id": 6,
+          "seller_order_id": 5,
+          "product_id": 1,
+          "title": "iPhone 12 128GB",
+          "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+          "unit_price_minor": 250050,
+          "quantity": 2
+         }
+        ]
+       },
+       {
+        "id": 6,
+        "order_id": 3,
+        "seller_id": 3,
+        "buyer_id": 4,
+        "subtotal_minor": 100000,
+        "settle_currency": "NGN",
+        "settle_gross_minor": 100000,
+        "status": "refunded",
+        "pickup_point_id": null,
+        "shipped_at": null,
+        "delivered_at": "2026-10-23T01:35:19.000Z",
+        "buyer_confirmed_at": null,
+        "release_at": "2026-10-30T01:35:19.000Z",
+        "completed_at": null,
+        "auto_completed": 0,
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "order_number": "AH-MVKASO41-6F34ED",
+        "payment_method": "paystack",
+        "payment_currency": "NGN",
+        "order_status": "paid",
+        "seller_name": "Seller2 Test",
+        "seller_avatar": null,
+        "buyer_name": "Buyer Test",
+        "buyer_avatar": null,
+        "pickup_point": null,
+        "items": [
+         {
+          "id": 7,
+          "seller_order_id": 6,
+          "product_id": 2,
+          "title": "Calculus Textbook",
+          "image": "http://localhost:4000/uploads/products/9519ab04-2aa6-4bd1-ab92-0a38fe5064d6.png",
+          "unit_price_minor": 100000,
+          "quantity": 1
+         }
+        ]
+       }
+      ],
+      "payment": {
+       "provider": "paystack",
+       "status": "succeeded",
+       "reference": "ahia_AH-MVKASO41-6F34ED_0b60e6",
+       "expiresAt": "2026-10-23T02:05:19.000Z",
+       "destinationTag": null,
+       "txHash": null
+      }
+     }
+    }
+   }
+  },
+  "GET /orders/seller-orders/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "sellerOrder": {
+      "id": 5,
+      "order_id": 3,
+      "seller_id": 2,
+      "buyer_id": 4,
+      "subtotal_minor": 500100,
+      "settle_currency": "NGN",
+      "settle_gross_minor": 500100,
+      "status": "completed",
+      "pickup_point_id": null,
+      "shipped_at": "2026-10-23T01:35:19.000Z",
+      "delivered_at": "2026-10-23T01:35:19.000Z",
+      "buyer_confirmed_at": "2026-10-23T01:35:19.000Z",
+      "release_at": "2026-10-23T01:35:19.000Z",
+      "completed_at": "2026-10-23T01:35:19.000Z",
+      "auto_completed": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "order_number": "AH-MVKASO41-6F34ED",
+      "payment_method": "paystack",
+      "payment_currency": "NGN",
+      "order_status": "paid",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "buyer_name": "Buyer Test",
+      "buyer_avatar": null,
+      "pickup_point": null,
+      "items": [
+       {
+        "id": 6,
+        "seller_order_id": 5,
+        "product_id": 1,
+        "title": "iPhone 12 128GB",
+        "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+        "unit_price_minor": 250050,
+        "quantity": 2
+       }
+      ],
+      "refundRequests": [
+       {
+        "id": 1,
+        "reason": "damaged",
+        "details": "screen cracked",
+        "status": "rejected",
+        "resolution_note": "Item was fine",
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "resolved_at": "2026-10-23T01:35:19.000Z"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "GET /seller/orders/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "sellerOrder": {
+      "id": 5,
+      "order_id": 3,
+      "seller_id": 2,
+      "buyer_id": 4,
+      "subtotal_minor": 500100,
+      "settle_currency": "NGN",
+      "settle_gross_minor": 500100,
+      "fee_bps": 500,
+      "fee_minor": 25005,
+      "seller_net_minor": 475095,
+      "status": "completed",
+      "pickup_point_id": null,
+      "shipped_at": "2026-10-23T01:35:19.000Z",
+      "delivered_at": "2026-10-23T01:35:19.000Z",
+      "buyer_confirmed_at": "2026-10-23T01:35:19.000Z",
+      "release_at": "2026-10-23T01:35:19.000Z",
+      "completed_at": "2026-10-23T01:35:19.000Z",
+      "auto_completed": 0,
+      "created_at": "2026-10-23T01:35:19.000Z",
+      "order_number": "AH-MVKASO41-6F34ED",
+      "payment_method": "paystack",
+      "payment_currency": "NGN",
+      "order_status": "paid",
+      "seller_name": "Seller Test",
+      "seller_avatar": "http://localhost:4000/uploads/avatars/4c68311e-e1cf-4ab8-9495-8d5a64d8c54f.png",
+      "buyer_name": "Buyer Test",
+      "buyer_avatar": null,
+      "pickup_point": null,
+      "items": [
+       {
+        "id": 6,
+        "seller_order_id": 5,
+        "product_id": 1,
+        "title": "iPhone 12 128GB",
+        "image": "http://localhost:4000/uploads/products/1d4ec9c4-1cea-4d40-9e92-3ab80f9cdc83.png",
+        "unit_price_minor": 250050,
+        "quantity": 2
+       }
+      ],
+      "refundRequests": [
+       {
+        "id": 1,
+        "reason": "damaged",
+        "details": "screen cracked",
+        "status": "rejected",
+        "resolution_note": "Item was fine",
+        "created_at": "2026-10-23T01:35:19.000Z",
+        "resolved_at": "2026-10-23T01:35:19.000Z"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "GET /wishlist": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "items": [
+      {
+       "id": 3,
+       "title": "Last Unit Lamp",
+       "price_minor": 50000,
+       "currency": "NGN",
+       "status": "active",
+       "stock": 1,
+       "added_at": "2026-10-23T01:35:19.000Z",
+       "image_url": "http://localhost:4000/uploads/products/79b1d9c4-cdf9-4d0d-9b03-21cd89869483.png"
+      }
+     ]
+    }
+   }
+  },
+  "DELETE /wishlist/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "items": []
+    }
+   }
+  },
+  "DELETE /products/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "DELETE /products/:id/images/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /payouts/accounts/:id/default": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "accounts": [
+      {
+       "id": 3,
+       "type": "bank",
+       "currency": "NGN",
+       "isDefault": true,
+       "bankName": "Access Bank",
+       "bankCode": null,
+       "accountName": "Seller Test",
+       "accountNumberMasked": "****3210",
+       "xrpAddress": null,
+       "xrpDestTag": null
+      },
+      {
+       "id": 2,
+       "type": "bank",
+       "currency": "NGN",
+       "isDefault": false,
+       "bankName": "GTBank",
+       "bankCode": null,
+       "accountName": "Seller Test",
+       "accountNumberMasked": "****6789",
+       "xrpAddress": null,
+       "xrpDestTag": null
+      }
+     ]
+    }
+   }
+  },
+  "DELETE /payouts/accounts/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "GET /payouts": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "payouts": [
+      {
+       "id": 2,
+       "currency": "NGN",
+       "amount_minor": 475095,
+       "status": "failed",
+       "requested_at": "2026-10-23T01:35:20.000Z",
+       "completed_at": "2026-10-23T01:35:20.000Z",
+       "failure_reason": "Account name mismatch"
+      }
+     ]
+    }
+   }
+  },
+  "GET /payouts/accounts": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "accounts": [
+      {
+       "id": 2,
+       "type": "bank",
+       "currency": "NGN",
+       "isDefault": false,
+       "bankName": "GTBank",
+       "bankCode": null,
+       "accountName": "Seller Test",
+       "accountNumberMasked": "****6789",
+       "xrpAddress": null,
+       "xrpDestTag": null
+      }
+     ]
+    }
+   }
+  },
+  "DELETE /wallets/:id": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /orders/refunds/:id/cancel": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /admin/refunds/:id/mark-paid": {
+   "status": 200,
+   "request": {
+    "txHash": "F00DBABE"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /admin/categories": {
+   "status": 201,
+   "request": {
+    "name": "Gadgets",
+    "parentId": 1,
+    "position": 5
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "category": {
+      "id": 17,
+      "parent_id": 1,
+      "name": "Gadgets",
+      "slug": "gadgets",
+      "icon": null,
+      "position": 5
+     }
+    }
+   }
+  },
+  "PATCH /admin/categories/:id": {
+   "status": 200,
+   "request": {
+    "name": "Gadgets & Gear"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "category": {
+      "id": 17,
+      "parent_id": 1,
+      "name": "Gadgets & Gear",
+      "slug": "gadgets",
+      "icon": null,
+      "position": 5
+     }
+    }
+   }
+  },
+  "POST /admin/pickup-points": {
+   "status": 201,
+   "request": {
+    "universityId": 1,
+    "name": "Library Steps",
+    "description": "Behind the main library"
+   },
+   "response": {
+    "success": true,
+    "data": {
+     "id": 6
+    }
+   }
+  },
+  "GET /pickup-points": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "pickupPoints": [
+      {
+       "id": 6,
+       "name": "Library Steps",
+       "description": "Behind the main library"
+      },
+      {
+       "id": 1,
+       "name": "Main Gate",
+       "description": "Meet at the main gate"
+      }
+     ]
+    }
+   }
+  },
+  "PATCH /admin/products/:id": {
+   "status": 200,
+   "request": {
+    "status": "removed"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "PATCH /admin/universities/:id": {
+   "status": 200,
+   "request": {
+    "active": false
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "PATCH /admin/reports/:id": {
+   "status": 200,
+   "request": {
+    "status": "reviewed"
+   },
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "POST /admin/flags/:id/resolve": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": null
+   }
+  },
+  "GET /admin/users": {
+   "status": 200,
+   "response": {
+    "success": true,
+    "data": {
+     "users": [
+      {
+       "id": 3,
+       "email": "seller2@t.com",
+       "phone": null,
+       "role": "user",
+       "status": "active",
+       "kyc_status": "approved",
+       "university_id": 1,
+       "created_at": "2026-10-23T01:35:17.000Z",
+       "display_name": "Seller2 Test"
+      },
+      {
+       "id": 2,
+       "email": "seller@t.com",
+       "phone": "+2348011112222",
+       "role": "user",
+       "status": "active",
+       "kyc_status": "approved",
+       "university_id": 1,
+       "created_at": "2026-10-23T01:35:17.000Z",
+       "display_name": "Seller Test"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "errors": {
+  "UNSUPPORTED_FILE": {
+   "status": 400,
+   "code": "UNSUPPORTED_FILE",
+   "message": "Unsupported file type. Allowed: jpg, png, webp"
+  },
+  "KYC_REQUIRED": {
+   "status": 403,
+   "code": "KYC_REQUIRED",
+   "message": "Complete ID verification (KYC) before selling"
+  },
+  "KYC_PENDING": {
+   "status": 409,
+   "code": "KYC_PENDING",
+   "message": "Your verification is already under review"
+  },
+  "FORBIDDEN": {
+   "status": 403,
+   "code": "FORBIDDEN",
+   "message": "Insufficient permissions"
+  },
+  "KYC_ALREADY_REVIEWED": {
+   "status": 409,
+   "code": "KYC_ALREADY_REVIEWED",
+   "message": "This submission was already reviewed"
+  },
+  "IMAGE_REQUIRED": {
+   "status": 400,
+   "code": "IMAGE_REQUIRED",
+   "message": "Add at least one image before publishing"
+  },
+  "NOT_FOUND": {
+   "status": 404,
+   "code": "NOT_FOUND",
+   "message": "Product not found"
+  },
+  "VALIDATION_ERROR": {
+   "status": 400,
+   "code": "VALIDATION_ERROR",
+   "message": "Validation failed",
+   "details": [
+    {
+     "path": "price",
+     "message": "Price can have at most 2 decimal places"
+    }
+   ]
+  },
+  "OWN_PRODUCT": {
+   "status": 400,
+   "code": "OWN_PRODUCT",
+   "message": "You cannot buy your own product"
+  },
+  "INSUFFICIENT_STOCK": {
+   "status": 400,
+   "code": "INSUFFICIENT_STOCK",
+   "message": "Only 5 in stock"
+  },
+  "ITEM_UNAVAILABLE": {
+   "status": 409,
+   "code": "ITEM_UNAVAILABLE",
+   "message": "\"Last Unit Lamp\" is no longer available"
+  },
+  "CART_EMPTY": {
+   "status": 400,
+   "code": "CART_EMPTY",
+   "message": "Your cart is empty"
+  },
+  "PAYMENT_METHOD_UNAVAILABLE": {
+   "status": 400,
+   "code": "PAYMENT_METHOD_UNAVAILABLE",
+   "message": "Card payments in CAD are not available yet. Pay with XRP instead."
+  },
+  "INVALID_STATE": {
+   "status": 409,
+   "code": "INVALID_STATE",
+   "message": "Receipt can only be confirmed once, after the seller marks the order delivered"
+  },
+  "REFUND_NOT_ALLOWED": {
+   "status": 409,
+   "code": "REFUND_NOT_ALLOWED",
+   "message": "A refund cannot be requested for this order right now"
+  },
+  "NOTHING_TO_WITHDRAW": {
+   "status": 400,
+   "code": "NOTHING_TO_WITHDRAW",
+   "message": "You have no available XRP balance to withdraw"
+  },
+  "NO_ORDER_RELATION": {
+   "status": 403,
+   "code": "NO_ORDER_RELATION",
+   "message": "You can only message buyers who have ordered from you"
+  },
+  "ALREADY_REVIEWED": {
+   "status": 409,
+   "code": "ALREADY_REVIEWED",
+   "message": "You already reviewed this product for this order"
+  },
+  "NOT_REVIEWABLE": {
+   "status": 403,
+   "code": "NOT_REVIEWABLE",
+   "message": "You can only review products from your own delivered orders"
+  },
+  "ACCOUNT_SUSPENDED": {
+   "status": 403,
+   "code": "ACCOUNT_SUSPENDED",
+   "message": "This account is suspended"
+  },
+  "ACCOUNT_UNAVAILABLE": {
+   "status": 401,
+   "code": "ACCOUNT_UNAVAILABLE",
+   "message": "Account unavailable"
+  },
+  "INVALID_CREDENTIALS": {
+   "status": 401,
+   "code": "INVALID_CREDENTIALS",
+   "message": "Current password is incorrect"
+  },
+  "ROUTE_NOT_FOUND": {
+   "status": 404,
+   "code": "ROUTE_NOT_FOUND",
+   "message": "Route GET /api/v1/nope not found"
+  },
+  "REFRESH_REUSED": {
+   "status": 401,
+   "code": "REFRESH_REUSED",
+   "message": "Session expired, please log in again"
+  },
+  "LINK_INVALID": {
+   "status": 400,
+   "code": "LINK_INVALID",
+   "message": "This verification link is invalid or has expired"
+  },
+  "ACCOUNT_IN_USE": {
+   "status": 409,
+   "code": "ACCOUNT_IN_USE",
+   "message": "This account has payout history and cannot be deleted"
+  }
+ }
+}
